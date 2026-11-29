@@ -1,6 +1,6 @@
 'use strict';
 // 貼上 LINE Developers 所提供的 LIFF ID；空白時可在一般瀏覽器試玩。
-const LIFF_ID = '';
+const LIFF_ID = '2012850514-rAOY0Prd';
 const names={xingang:'新港',chenggong:'成功',madawdaw:'Madawdaw'};
 const order=['xingang','chenggong','madawdaw'];
 let slots=[null,null,null],selected=null,passed=false,ready=false;
